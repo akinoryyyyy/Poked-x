@@ -154,6 +154,6 @@ Comparacoes feitas: 1
 
 <div align="center">
 
-Feito com ❤️ e muitas Poké Bolas por **[@SEU-USUARIO](https://github.com/SEU-USUARIO)**
+Feito com ❤️ e muitas Poké Bolas por **[@akinoryyy(Murilo Amaral](https://github.com/akinoryyyyy)**
 
 </div>
