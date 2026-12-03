@@ -1,0 +1,55 @@
+# ===== Executáveis =====
+pokedex
+*.exe
+*.out
+*.app
+
+# ===== Arquivos objeto e compilados =====
+*.o
+*.obj
+*.ko
+*.elf
+*.ilk
+*.pdb
+*.gch
+*.pch
+
+# ===== Bibliotecas =====
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# ===== Pastas de build =====
+build/
+Build/
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# ===== Visual Studio / VS Code =====
+.vs/
+.vscode/
+*.suo
+*.user
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# ===== IDEs diversas =====
+.idea/
+*.swp
+*~
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+desktop.ini
